@@ -31,5 +31,7 @@ npm run dev
 ## Deploy
 
 ```bash
-vercel --prod
+npm run build
 ```
+
+Deploy the `dist` folder to any static hosting provider (Vercel, Netlify, GitHub Pages, etc.).
